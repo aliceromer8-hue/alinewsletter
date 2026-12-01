@@ -1,5 +1,5 @@
 {
-  "current": 65,
+  "current": 66,
   "history": [
     {
       "num": 1,
@@ -433,6 +433,13 @@
       "headline": "El futuro de la publicidad en el Perú: desafíos y oportunidades para la industria",
       "articleCount": 34,
       "file": "ediciones/064.html"
+    },
+    {
+      "num": 65,
+      "date": "2026-12-01",
+      "headline": "Por qué estas marcas se hicieron virales en 2026 y qué enseñan a los marketers sobre estra",
+      "articleCount": 27,
+      "file": "ediciones/065.html"
     }
   ]
 }
