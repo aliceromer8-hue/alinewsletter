@@ -1,5 +1,5 @@
 {
-  "current": 67,
+  "current": 68,
   "history": [
     {
       "num": 1,
@@ -447,6 +447,13 @@
       "headline": "El futuro de la publicidad en el Perú: desafíos y oportunidades para la industria",
       "articleCount": 27,
       "file": "ediciones/066.html"
+    },
+    {
+      "num": 67,
+      "date": "2026-12-03",
+      "headline": "Vuelve la caravana navideña de Coca-Cola: conoce las fechas, horarios y rutas en Lima",
+      "articleCount": 32,
+      "file": "ediciones/067.html"
     }
   ]
 }
