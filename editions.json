@@ -1,5 +1,5 @@
 {
-  "current": 68,
+  "current": 69,
   "history": [
     {
       "num": 1,
@@ -454,6 +454,13 @@
       "headline": "Vuelve la caravana navideña de Coca-Cola: conoce las fechas, horarios y rutas en Lima",
       "articleCount": 32,
       "file": "ediciones/067.html"
+    },
+    {
+      "num": 68,
+      "date": "2026-12-04",
+      "headline": "Toyota apuesta por el marketing emocional y el poder latino en su nueva campaña de navidad",
+      "articleCount": 30,
+      "file": "ediciones/068.html"
     }
   ]
 }
