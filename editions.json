@@ -1,5 +1,5 @@
 {
-  "current": 69,
+  "current": 70,
   "history": [
     {
       "num": 1,
@@ -461,6 +461,13 @@
       "headline": "Toyota apuesta por el marketing emocional y el poder latino en su nueva campaña de navidad",
       "articleCount": 30,
       "file": "ediciones/068.html"
+    },
+    {
+      "num": 69,
+      "date": "2026-12-07",
+      "headline": "Comunicar sostenibilidad sin caer en discursos corporativos: el nuevo reto de las marcas",
+      "articleCount": 32,
+      "file": "ediciones/069.html"
     }
   ]
 }
