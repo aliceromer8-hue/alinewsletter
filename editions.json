@@ -1,5 +1,5 @@
 {
-  "current": 70,
+  "current": 71,
   "history": [
     {
       "num": 1,
@@ -468,6 +468,13 @@
       "headline": "Comunicar sostenibilidad sin caer en discursos corporativos: el nuevo reto de las marcas",
       "articleCount": 32,
       "file": "ediciones/069.html"
+    },
+    {
+      "num": 70,
+      "date": "2026-12-08",
+      "headline": "Atrevia® lleva su construcción de marca “El amor cuida” desde Perú a siete países de Latin",
+      "articleCount": 31,
+      "file": "ediciones/070.html"
     }
   ]
 }
