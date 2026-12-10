@@ -1,5 +1,5 @@
 {
-  "current": 71,
+  "current": 72,
   "history": [
     {
       "num": 1,
@@ -475,6 +475,13 @@
       "headline": "Atrevia® lleva su construcción de marca “El amor cuida” desde Perú a siete países de Latin",
       "articleCount": 31,
       "file": "ediciones/070.html"
+    },
+    {
+      "num": 71,
+      "date": "2026-12-10",
+      "headline": "Mientras la publicidad en buscadores como Google se acerca a su techo, los anuncios en las",
+      "articleCount": 29,
+      "file": "ediciones/071.html"
     }
   ]
 }
