@@ -1,5 +1,5 @@
 {
-  "current": 72,
+  "current": 73,
   "history": [
     {
       "num": 1,
@@ -482,6 +482,13 @@
       "headline": "Mientras la publicidad en buscadores como Google se acerca a su techo, los anuncios en las",
       "articleCount": 29,
       "file": "ediciones/071.html"
+    },
+    {
+      "num": 72,
+      "date": "2026-12-11",
+      "headline": "Los jóvenes rechazan la publicidad excesiva: 49% abandona anuncios por saturación y 45% po",
+      "articleCount": 25,
+      "file": "ediciones/072.html"
     }
   ]
 }
