@@ -1,5 +1,5 @@
 {
-  "current": 73,
+  "current": 74,
   "history": [
     {
       "num": 1,
@@ -489,6 +489,13 @@
       "headline": "Los jóvenes rechazan la publicidad excesiva: 49% abandona anuncios por saturación y 45% po",
       "articleCount": 25,
       "file": "ediciones/072.html"
+    },
+    {
+      "num": 73,
+      "date": "2026-12-12",
+      "headline": "Rebranding en el entretenimiento digital: ParyajPam se convierte en ApuestaPam para el púb",
+      "articleCount": 28,
+      "file": "ediciones/073.html"
     }
   ]
 }
