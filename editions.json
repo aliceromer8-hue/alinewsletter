@@ -1,5 +1,5 @@
 {
-  "current": 74,
+  "current": 75,
   "history": [
     {
       "num": 1,
@@ -496,6 +496,13 @@
       "headline": "Rebranding en el entretenimiento digital: ParyajPam se convierte en ApuestaPam para el púb",
       "articleCount": 28,
       "file": "ediciones/073.html"
+    },
+    {
+      "num": 74,
+      "date": "2026-12-15",
+      "headline": "El futuro de la publicidad en el Perú: desafíos y oportunidades para la industria",
+      "articleCount": 24,
+      "file": "ediciones/074.html"
     }
   ]
 }
