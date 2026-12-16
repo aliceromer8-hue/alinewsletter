@@ -1,5 +1,5 @@
 {
-  "current": 75,
+  "current": 76,
   "history": [
     {
       "num": 1,
@@ -503,6 +503,13 @@
       "headline": "El futuro de la publicidad en el Perú: desafíos y oportunidades para la industria",
       "articleCount": 24,
       "file": "ediciones/074.html"
+    },
+    {
+      "num": 75,
+      "date": "2026-12-16",
+      "headline": "Campaña navideña 2026: cuatro claves tecnológicas para afrontar el aumento de las ventas",
+      "articleCount": 26,
+      "file": "ediciones/075.html"
     }
   ]
 }
