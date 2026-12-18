@@ -1,5 +1,5 @@
 {
-  "current": 77,
+  "current": 78,
   "history": [
     {
       "num": 1,
@@ -517,6 +517,13 @@
       "headline": "Campaña navideña 2026: PRODUCE proyecta ventas por S/17.200 millones y un gasto de hasta S",
       "articleCount": 31,
       "file": "ediciones/076.html"
+    },
+    {
+      "num": 77,
+      "date": "2026-12-18",
+      "headline": "Campaña navideña 2026: cuatro claves tecnológicas para afrontar el aumento de las ventas",
+      "articleCount": 32,
+      "file": "ediciones/077.html"
     }
   ]
 }
