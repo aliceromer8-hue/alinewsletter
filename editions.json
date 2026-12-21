@@ -1,5 +1,5 @@
 {
-  "current": 78,
+  "current": 79,
   "history": [
     {
       "num": 1,
@@ -524,6 +524,13 @@
       "headline": "Campaña navideña 2026: cuatro claves tecnológicas para afrontar el aumento de las ventas",
       "articleCount": 32,
       "file": "ediciones/077.html"
+    },
+    {
+      "num": 78,
+      "date": "2026-12-21",
+      "headline": "Solo 23% de los marketers automatiza sus estrategias de SEO y apenas 10% utiliza inteligen",
+      "articleCount": 33,
+      "file": "ediciones/078.html"
     }
   ]
 }
