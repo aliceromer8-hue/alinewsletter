@@ -1,5 +1,5 @@
 {
-  "current": 79,
+  "current": 80,
   "history": [
     {
       "num": 1,
@@ -531,6 +531,13 @@
       "headline": "Solo 23% de los marketers automatiza sus estrategias de SEO y apenas 10% utiliza inteligen",
       "articleCount": 33,
       "file": "ediciones/078.html"
+    },
+    {
+      "num": 79,
+      "date": "2026-12-22",
+      "headline": "Solo 23% de los marketers automatiza sus estrategias de SEO y apenas 10% utiliza inteligen",
+      "articleCount": 33,
+      "file": "ediciones/079.html"
     }
   ]
 }
