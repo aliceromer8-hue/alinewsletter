@@ -1,5 +1,5 @@
 {
-  "current": 80,
+  "current": 81,
   "history": [
     {
       "num": 1,
@@ -538,6 +538,13 @@
       "headline": "Solo 23% de los marketers automatiza sus estrategias de SEO y apenas 10% utiliza inteligen",
       "articleCount": 33,
       "file": "ediciones/079.html"
+    },
+    {
+      "num": 80,
+      "date": "2026-12-23",
+      "headline": "Navidad en Perú: 3 campañas de marketing que regresan",
+      "articleCount": 26,
+      "file": "ediciones/080.html"
     }
   ]
 }
