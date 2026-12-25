@@ -1,5 +1,5 @@
 {
-  "current": 82,
+  "current": 83,
   "history": [
     {
       "num": 1,
@@ -552,6 +552,13 @@
       "headline": "Navidad en Perú: 3 campañas de marketing que regresan",
       "articleCount": 33,
       "file": "ediciones/081.html"
+    },
+    {
+      "num": 82,
+      "date": "2026-12-25",
+      "headline": "Campaña navideña en Gamarra alcanzaría S/1,650 millones en ventas, 36% más que en 2025",
+      "articleCount": 27,
+      "file": "ediciones/082.html"
     }
   ]
 }
