@@ -1,5 +1,5 @@
 {
-  "current": 85,
+  "current": 86,
   "history": [
     {
       "num": 1,
@@ -573,6 +573,13 @@
       "headline": "Navidad en Perú: 3 campañas de marketing que regresan",
       "articleCount": 34,
       "file": "ediciones/084.html"
+    },
+    {
+      "num": 85,
+      "date": "2026-12-30",
+      "headline": "Navidad en Perú: 3 campañas de marketing que regresan",
+      "articleCount": 27,
+      "file": "ediciones/085.html"
     }
   ]
 }
