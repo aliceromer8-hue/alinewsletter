@@ -1,5 +1,5 @@
 {
-  "current": 86,
+  "current": 87,
   "history": [
     {
       "num": 1,
@@ -580,6 +580,13 @@
       "headline": "Navidad en Perú: 3 campañas de marketing que regresan",
       "articleCount": 27,
       "file": "ediciones/085.html"
+    },
+    {
+      "num": 86,
+      "date": "2026-12-31",
+      "headline": "AI loops: cómo crear bucles de inteligencia artificial para mejorar tus procesos de market",
+      "articleCount": 26,
+      "file": "ediciones/086.html"
     }
   ]
 }
