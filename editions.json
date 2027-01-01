@@ -1,5 +1,5 @@
 {
-  "current": 87,
+  "current": 88,
   "history": [
     {
       "num": 1,
@@ -587,6 +587,13 @@
       "headline": "AI loops: cómo crear bucles de inteligencia artificial para mejorar tus procesos de market",
       "articleCount": 26,
       "file": "ediciones/086.html"
+    },
+    {
+      "num": 87,
+      "date": "2027-01-01",
+      "headline": "Medios: Video corto transforma la publicidad de las marcas",
+      "articleCount": 26,
+      "file": "ediciones/087.html"
     }
   ]
 }
